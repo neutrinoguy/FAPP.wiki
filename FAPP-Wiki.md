@@ -45,4 +45,4 @@ This three steps makes it fast as light to complete your applications. So, now y
 
 
 
-For more queries you can visit our FAQ page.
+For more queries you can visit our [FAQ page](https://github.com/neutrinoguy/FAPP/wiki/FAPP-FAQ).
