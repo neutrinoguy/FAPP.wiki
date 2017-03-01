@@ -24,7 +24,7 @@ So, be ready to FAPP your every applications. :confetti_ball: :confetti_ball:
 
 It's very simple to use we the fapp team :smile: believes in the magic rule of three. To use FAPP you follow 3 simple steps.
 
-**Visit our FAPP site:** Comming :soon:
+**Visit our FAPP site:** Coming :soon:
 
 :one: Select your reason of Application.
 :two:  Fill the import details.
