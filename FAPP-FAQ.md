@@ -7,7 +7,7 @@ Ok, FAPP contains the most common application in use as it is in the primitive s
 
 <b style="font-size:20px">What to do if I want to contribute to this project?</b>
 
-Sure, as it is a open source project :octocat: we always people to work with it. There are two ways to contribute.
+Sure, as it is a open source project :octocat: we always want people to work with it. There are two ways to contribute.
 
 <b>Technical side</b>
 <br>
